@@ -52,6 +52,8 @@ Do this before sharing the public URL. Production shop registration is disabled 
 
 `render.yaml` runs `alembic upgrade head` as a pre-deploy command. Render requires a paid web service for pre-deploy commands; the declared plan and persistent disk are paid resources. The production Docker image prebuilds the Reflex frontend and starts `reflex run --env prod`. Render handles TLS and WebSocket forwarding for the single web service.
 
+The Dockerfile includes Node.js 22.24.0 and npm because Reflex 0.11 needs Node 22.22.0 or newer when compiling the frontend. If a Render build reports that the detected Node version is `None`, commit and push the updated Dockerfile, then redeploy the latest commit. The build prints the Node and npm versions before exporting the frontend.
+
 ## 5. Verify and operate
 
 Run local checks before each push:
