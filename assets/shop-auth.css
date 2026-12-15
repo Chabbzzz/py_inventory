@@ -1,0 +1,72 @@
+/* Dedicated store account pages. */
+.admin-sidebar .sidebar-account { margin-top: auto; }
+.shop-auth-page { min-height: 100vh; background: #f1f5f9; color: #1e293b; }
+.shop-auth-header { background: #1e293b; color: #fff; border-bottom: 1px solid #334155; }
+.shop-auth-header-inner { max-width: 1320px; margin: auto; padding: 23px 40px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.shop-auth-header-label { display: flex; align-items: center; gap: 9px; color: #cbd5e1; font-size: 10px; font-weight: 600; letter-spacing: .13em; }
+.shop-auth-main { min-height: calc(100vh - 89px); padding: 56px 32px 32px; display: flex; align-items: center; justify-content: center; }
+.shop-auth-container { width: 100%; max-width: 1000px; }
+.shop-auth-container.registration { max-width: 1120px; }
+.shop-auth-container > .back-link { margin-bottom: 20px; }
+.shop-auth-card { display: grid; grid-template-columns: .9fr 1.15fr; border: 1px solid #dce4ee; border-radius: 18px; background: #fff; overflow: hidden; box-shadow: 0 18px 60px #1e293b08; }
+.registration .shop-auth-card { grid-template-columns: .8fr 1.3fr; }
+.shop-auth-overview { padding: 48px 36px; background: linear-gradient(145deg, #f0f5ff, #f8faff); border-right: 1px solid #e1e9f5; display: flex; flex-direction: column; align-items: flex-start; }
+.shop-auth-mark { width: 58px; height: 58px; border-radius: 15px; display: grid; place-items: center; background: #2563eb; color: #fff; box-shadow: 0 8px 20px #2563eb24; margin-bottom: 30px; }
+.shop-auth-overview .eyebrow { font-size: 10px; }
+.shop-auth-headline { font-size: 32px; line-height: 1.2; letter-spacing: -.04em; max-width: 310px; margin-bottom: 18px; }
+.shop-auth-intro { font-size: 13px; line-height: 1.8; color: #64748b; max-width: 290px; }
+.shop-auth-features { display: flex; flex-direction: column; gap: 26px; margin: 36px 0; }
+.shop-auth-feature { display: flex; align-items: flex-start; gap: 13px; }
+.shop-auth-feature-icon { display: grid; place-items: center; width: 36px; height: 38px; border-radius: 9px; border: 1px solid #dce7fb; background: #fff; color: #5076ba; flex-shrink: 0; }
+.shop-auth-feature > div:last-child { padding-top: 2px; }
+.shop-auth-feature p:first-child { font-size: 12px; color: #334155; margin-bottom: 7px; }
+.shop-auth-feature p:last-child { font-size: 11px; color: #64748b; line-height: 1.7; }
+.shop-auth-aside-caption { display: flex; align-items: center; gap: 8px; border-top: 1px solid #dfe7f3; padding-top: 22px; width: 100%; color: #71819c; font-size: 11px; margin-top: auto; }
+.shop-auth-form-panel { min-width: 0; }
+.shop-auth-tabs { display: flex; gap: 30px; border-bottom: 1px solid #e2e8f0; padding: 0 40px; }
+.shop-auth-tab { padding: 22px 0 19px; font-size: 13px; color: #64748b; font-weight: 500; border-bottom: 3px solid transparent; }
+.shop-auth-tab:hover { color: #2563eb; }
+.shop-auth-tab.active { color: #2563eb; border-color: #2563eb; }
+.shop-auth-form-body { padding: 36px 40px; }
+.shop-auth-form-body > .eyebrow { font-size: 9px; }
+.shop-auth-title { font-size: 28px; line-height: 1.2; letter-spacing: -.035em; margin-bottom: 13px; }
+.shop-auth-form-body > .muted { font-size: 13px; line-height: 1.7; }
+.shop-account-form { display: flex; flex-direction: column; gap: 22px; margin-top: 30px; }
+.shop-account-form .field-label { font-size: 12px; }
+.shop-account-form .rt-TextFieldRoot { background: #fff; }
+.shop-account-form .rt-TextFieldSlot { color: #94a3b8; }
+.shop-account-form > .rt-Button { height: 46px; margin-top: 4px; font-size: 13px; }
+.shop-auth-field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 18px; }
+.shop-form-section { display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+.shop-form-section h3 { font-size: 13px; font-weight: 600; }
+.shop-form-step { width: 25px; height: 25px; border-radius: 7px; background: #eff6ff; color: #2563eb; display: grid; place-items: center; font-size: 10px; font-weight: 600; }
+.shop-auth-switch { border-top: 1px solid #edf1f6; padding-top: 22px; margin-top: 26px; font-size: 12px; line-height: 1.8; text-align: center; color: #64748b; }
+.shop-auth-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 11px; color: #8592a5; padding: 24px 3px; }
+.shop-auth-footer a { display: inline-flex; align-items: center; gap: 6px; color: #64748b; }
+.shop-auth-footer a:hover { color: #2563eb; }
+@media (max-width: 900px) {
+    .shop-auth-main { padding: 36px 24px 24px; }
+    .shop-auth-overview { padding: 36px 26px; }
+    .shop-auth-form-body { padding: 30px 26px; }
+    .shop-auth-tabs { padding-inline: 26px; }
+    .shop-auth-headline { font-size: 27px; }
+    .shop-auth-title { font-size: 25px; }
+    .shop-auth-field-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+    .shop-auth-header-inner { padding: 18px 22px; }
+    .shop-auth-header-label { font-size: 9px; gap: 7px; }
+    .shop-auth-main { padding: 26px 16px 16px; min-height: calc(100vh - 78px); align-items: flex-start; }
+    .shop-auth-card, .registration .shop-auth-card { grid-template-columns: 1fr; border-radius: 14px; }
+    .shop-auth-overview { padding: 24px; border-right: 0; border-bottom: 1px solid #e1e9f5; }
+    .shop-auth-mark { width: 42px; height: 42px; border-radius: 11px; margin-bottom: 18px; }
+    .shop-auth-mark svg { width: 22px; }
+    .shop-auth-headline { font-size: 26px; max-width: none; margin-bottom: 0; }
+    .shop-auth-intro, .shop-auth-features, .shop-auth-aside-caption { display: none; }
+    .shop-auth-tabs { padding-inline: 24px; gap: 28px; }
+    .shop-auth-tab { font-size: 12px; padding-block: 18px 15px; }
+    .shop-auth-form-body { padding: 28px 24px; }
+    .shop-auth-title { font-size: 25px; }
+    .shop-auth-form-body > .muted { font-size: 12px; }
+    .shop-auth-footer { flex-direction: column; align-items: flex-start; gap: 10px; padding: 20px 4px; font-size: 10px; }
+}

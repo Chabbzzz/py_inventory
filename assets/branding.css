@@ -1,0 +1,72 @@
+/* Shared Nova Mobile logo and restrained brand surfaces. */
+.brand-logo {
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.admin-sidebar .brand-logo { width: 165px; }
+.shop-auth-header .brand-logo { width: 150px; }
+.auth-aside .brand-logo { width: 180px; }
+.customer-site .navbar-inner .brand-logo { width: 150px; }
+
+.customer-site .store-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(270px, .8fr);
+    background: #1e293b;
+    color: #fff;
+    border-color: #334155;
+}
+.customer-site .store-hero .eyebrow { color: #67e8f9; }
+.customer-site .store-hero .hero-description { color: #cbd5e1; }
+.customer-site .store-hero .hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 25px 32px;
+}
+.hero-logo { display: block; width: min(100%, 350px); height: auto; object-fit: contain; }
+
+.customer-site .store-footer {
+    background: #1e293b;
+    border: 0;
+    border-radius: 12px;
+    color: #cbd5e1;
+    padding: 20px 28px;
+    margin-bottom: 24px;
+}
+.customer-site .store-footer a { color: #cbd5e1; }
+.customer-site .store-footer a:hover { color: #fff; }
+.customer-site .store-footer .brand-logo { width: 142px; }
+
+.shop-auth-logo-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 28px;
+    background: #1e293b;
+    border-radius: 12px;
+}
+.shop-auth-logo { display: block; width: min(100%, 260px); height: auto; }
+
+@media (max-width: 800px) {
+    .admin-sidebar .brand-logo { width: 125px; }
+    .shop-auth-header .brand-logo { width: 130px; }
+    .customer-site .navbar-inner .brand-logo { width: 130px; }
+    .customer-site .store-hero { grid-template-columns: minmax(0, 1fr) minmax(190px, .75fr); }
+}
+
+@media (max-width: 540px) {
+    .customer-site .navbar-inner .brand-logo { width: 125px; }
+    .customer-site .store-hero { grid-template-columns: 1fr; }
+    .customer-site .store-hero .hero-visual { display: flex; min-height: 0; padding: 0 24px 25px; }
+    .customer-site .store-hero .hero-logo { width: min(75%, 230px); }
+    .customer-site .store-footer { padding: 18px; }
+    .customer-site .store-footer .brand-logo { width: 115px; }
+    .shop-auth-logo-panel { padding: 12px; margin-bottom: 18px; }
+    .shop-auth-logo { width: min(100%, 170px); }
+}

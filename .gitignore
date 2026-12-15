@@ -1,0 +1,19 @@
+# Reflex and Python output
+.web/
+.venv/
+.states/
+.ui-review/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local credentials and uploaded product photos
+.env
+.env.*
+assets/product_images/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

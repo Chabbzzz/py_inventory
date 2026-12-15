@@ -1,0 +1,13 @@
+.venv/
+.web/
+.states/
+.ui-review/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.github/
+.env
+.env.*
+assets/product_images/
+*.pdf

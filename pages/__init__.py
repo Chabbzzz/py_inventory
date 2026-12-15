@@ -1,0 +1,1 @@
+"""Page registration modules."""

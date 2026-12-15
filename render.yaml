@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: nova-mobile
+    runtime: docker
+    region: singapore
+    plan: 1c-2g
+    dockerfilePath: ./Dockerfile
+    autoDeployTrigger: checksPass
+    preDeployCommand: python -m alembic upgrade head
+    healthCheckPath: /health/ready
+    disk:
+      name: product-photos
+      mountPath: /app/assets/product_images
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_UNPOOLED
+        sync: false
+      - key: PRODUCT_IMAGE_DIR
+        value: /app/assets/product_images
+      - key: SHOP_REGISTRATION_ENABLED
+        value: "false"
+      - key: REFLEX_SECRET_KEY
+        generateValue: true
+      - key: REFLEX_REDIS_URL
+        fromService:
+          type: keyvalue
+          name: nova-mobile-state
+          property: connectionString
+      - key: REFLEX_BACKEND_START_METHOD
+        value: spawn
+      - key: GRANIAN_WORKERS
+        value: "1"
+  - type: keyvalue
+    name: nova-mobile-state
+    region: singapore
+    plan: 256mb
+    ipAllowList: []
+    maxmemoryPolicy: noeviction
+    persistenceMode: journal-snapshot
