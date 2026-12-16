@@ -1,4 +1,4 @@
-/* Nova Mobile: shared tokens, accessible interactions, and responsive layouts. */
+j/* Nova Mobile: shared tokens, accessible interactions, and responsive layouts. */
 :root{--ink:#1e293b;--muted:#64748b;--blue:#2563eb;--line:#e2e8f0;--paper:#f8fafc;--radius:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:130px}body{margin:0;background:var(--paper);color:var(--ink)}
 .radix-themes{--default-font-family:Inter,"Segoe UI",Arial,sans-serif;--cursor-button:pointer;--color-background:var(--paper);--accent-9:#2563eb;--accent-10:#1d4ed8}

@@ -2,6 +2,8 @@
 
 A single Reflex application for the customer storefront and the shop inventory/order dashboard. Local development defaults to XAMPP MariaDB; production uses Neon PostgreSQL, Docker, and Render. See [DEPLOYMENT.md](DEPLOYMENT.md).
 
+To publish the app from this Windows computer while keeping XAMPP MySQL, see [TAILSCALE_DEPLOYMENT.md](TAILSCALE_DEPLOYMENT.md).
+
 ## Start locally
 
 1. Start MySQL in XAMPP. Only for a **new installation**, import [`schema.sql`](schema.sql) with phpMyAdmin. Re-importing it drops the existing tables and data; skip this if your database already exists.
